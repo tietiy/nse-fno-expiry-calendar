@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "NSE F&O expiry calendar (2016-2027)"
+authors:
+  - family-names: Lalwani
+    given-names: Abhishek
+    affiliation: tietiy.in
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/tietiy/nse-fno-expiry-calendar"
+url: "https://tietiy.in/fno-expiry-dates/"
+date-released: 2026-12-08
+keywords: [NSE, India, F&O, derivatives, expiry dates, Nifty, Bank Nifty, calendar, open data]

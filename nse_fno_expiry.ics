@@ -1,0 +1,1236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tietiy.in//NSE F&O expiry open data//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NSE F&O expiry dates (tietiy open data)
+X-WR-TIMEZONE:Asia/Kolkata
+X-WR-CALDESC:NIFTY weekly and NSE monthly F&O expiry dates. Past dates from
+  NSE F&O bhavcopy expiry fields; future dates listed by NSE or computed fr
+ om the current rule (marked). Compiled by Abhishek Lalwani\, tietiy.in. No
+ t affiliated with NSE.
+BEGIN:VEVENT
+UID:nse-expiry-2025-09-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-09-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250909
+DTEND;VALUE=DATE:20250910
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-09-16.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250916
+DTEND;VALUE=DATE:20250917
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-09-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-09-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-10-07.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251007
+DTEND;VALUE=DATE:20251008
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-10-14.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251014
+DTEND;VALUE=DATE:20251015
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-10-20.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-10-28.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-11-04.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251104
+DTEND;VALUE=DATE:20251105
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-11-11.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-11-18.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251118
+DTEND;VALUE=DATE:20251119
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-11-25.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-12-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-12-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251209
+DTEND;VALUE=DATE:20251210
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-12-16.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251216
+DTEND;VALUE=DATE:20251217
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-12-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251223
+DTEND;VALUE=DATE:20251224
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2025-12-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251230
+DTEND;VALUE=DATE:20251231
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-01-06.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-01-13.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-01-20.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-01-27.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-02-03.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-02-10.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-02-17.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-02-24.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-03-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-03-10.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-03-17.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-03-24.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-03-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-04-07.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-04-13.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-04-21.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-04-28.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-05-05.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-05-12.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-05-19.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-05-26.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-06-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-06-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-06-16.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-06-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-06-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-07-07.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-07-14.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-07-21.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-07-28.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-08-04.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-08-11.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-08-18.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-08-25.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-09-01.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-09-08.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-09-15.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-09-22.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-09-29.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-10-06.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-10-13.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-10-19.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-10-27.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-11-03.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-11-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-11-17.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-11-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-12-01.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-12-08.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-12-15.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-12-22.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2026-12-29.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-01-05.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:NIFTY weekly expiry
+DESCRIPTION:Contracts expiring: NIFTY.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-01-12.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-01-19.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-01-25.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-02-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-02-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-02-16.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-02-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:NSE F&O monthly expiry
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-03-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-03-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-03-16.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-03-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-03-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-04-06.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-04-13.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-04-20.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-04-27.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-05-04.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-05-11.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-05-18.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-05-25.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-06-01.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-06-08.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-06-15.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-06-22.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-06-29.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-07-06.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-07-13.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-07-20.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-07-27.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-08-03.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-08-10.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-08-17.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-08-24.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-08-31.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-09-07.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-09-14.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-09-21.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-09-28.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-10-05.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-10-12.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-10-19.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-10-26.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-11-02.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-11-09.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-11-16.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-11-23.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-11-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-12-07.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-12-14.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-12-21.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:NIFTY weekly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY. Computed from NSE's rule (NSE/FAOP/6
+ 8747): Tuesday weekly\, last Tuesday monthly\, previous trading day if a h
+ oliday. Check NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-expiry-2027-12-28.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:NSE F&O monthly expiry (computed)
+DESCRIPTION:Contracts expiring: NIFTY\, BANKNIFTY\, FINNIFTY\, MIDCPNIFTY\,
+  NIFTYNXT50\, stock F&O. Computed from NSE's rule (NSE/FAOP/68747): Tuesda
+ y weekly\, last Tuesday monthly\, previous trading day if a holiday. Check
+  NSE's contract list before relying on it.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
