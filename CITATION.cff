@@ -1,13 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below."
-title: "NSE F&O expiry calendar (2016-2027)"
-authors:
-  - family-names: Lalwani
-    given-names: Abhishek
-    affiliation: tietiy.in
+message: "If you use this dataset, please cite it as below and credit \"Data: tietiy.in\" with a link."
+title: "NSE F&O expiry calendar"
 type: dataset
+authors:
+  - family-names: "Lalwani"
+    given-names: "Abhishek"
+    affiliation: "tietiy.in"
+version: "1.1.0"
+date-released: "2026-12-20"
 license: CC-BY-4.0
 repository-code: "https://github.com/tietiy/nse-fno-expiry-calendar"
-url: "https://tietiy.in/fno-expiry-dates/"
-date-released: 2026-12-08
-keywords: [NSE, India, F&O, derivatives, expiry dates, Nifty, Bank Nifty, calendar, open data]
+url: "https://tietiy.in/data/open/tietiy-nse-fno-expiry/"
+abstract: "Every NSE futures and options expiry date since January 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty, Nifty Next 50, other index contracts and stock F&O), one row per underlying per expiry, plus the upcoming expiries: dates NSE has already listed and dates computed from NSE's current rule, clearly marked. CSV and a subscribable ICS calendar."
+keywords:
+  - "NSE"
+  - "India"
+  - "F&O"
+  - "derivatives"
+  - "expiry dates"
+  - "Nifty"
+  - "Bank Nifty"
+  - "calendar"
+  - "open data"

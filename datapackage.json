@@ -1,0 +1,251 @@
+{
+ "profile": "tabular-data-package",
+ "name": "tietiy-nse-fno-expiry",
+ "id": "https://tietiy.in/data/open/tietiy-nse-fno-expiry/",
+ "title": "NSE F&O expiry calendar",
+ "description": "Every NSE futures and options expiry date since January 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty, Nifty Next 50, other index contracts and stock F&O), one row per underlying per expiry, plus the upcoming expiries: dates NSE has already listed and dates computed from NSE's current rule, clearly marked. CSV and a subscribable ICS calendar.",
+ "version": "1.1.0",
+ "homepage": "https://tietiy.in/data/open/tietiy-nse-fno-expiry/",
+ "keywords": [
+  "NSE",
+  "India",
+  "F&O",
+  "derivatives",
+  "expiry dates",
+  "Nifty",
+  "Bank Nifty",
+  "calendar",
+  "open data"
+ ],
+ "created": "2026-12-08",
+ "modified": "2026-12-20",
+ "temporalCoverage": "2016-01-01/2026-12-17",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Data: tietiy.in (https://tietiy.in/data/open/tietiy-nse-fno-expiry/)",
+ "contributors": [
+  {
+   "title": "Abhishek Lalwani",
+   "role": "author",
+   "organization": "tietiy.in",
+   "path": "https://tietiy.in/authors/abhishek/"
+  },
+  {
+   "title": "tietiy.in",
+   "role": "publisher",
+   "path": "https://tietiy.in/"
+  }
+ ],
+ "sources": [
+  {
+   "title": "NSE F&O bhavcopy, expiry field only (UDiFF, from 8 Jul 2024)",
+   "path": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_YYYYMMDD_F_0000.csv.zip"
+  },
+  {
+   "title": "NSE F&O bhavcopy, expiry field only (old format, to 5 Jul 2024)",
+   "path": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/YYYY/MON/foDDMONYYYYbhav.csv.zip"
+  },
+  {
+   "title": "NSE circular NSE/FAOP/68747 (expiry day rule, 25 Jun 2025)",
+   "path": "https://nsearchives.nseindia.in/content/circulars/FAOP68747.pdf"
+  }
+ ],
+ "resources": [
+  {
+   "name": "expiry_history",
+   "path": "data/expiry_history.csv",
+   "title": "Past expiries",
+   "description": "One row per underlying per actual expiry since 2016.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 373575,
+   "hash": "sha256:48ab509d544f940357790199f67d6c76a78accc65335c71e73345115e60327d9",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "expiry_date",
+      "type": "date",
+      "description": "expiry date"
+     },
+     {
+      "name": "weekday",
+      "type": "string",
+      "description": "day name"
+     },
+     {
+      "name": "underlying",
+      "type": "string",
+      "description": "index symbol as NSE writes it, or STOCKS for all single-stock F&O"
+     },
+     {
+      "name": "segment",
+      "type": "string",
+      "description": "index or stock"
+     },
+     {
+      "name": "expiry_type",
+      "type": "string",
+      "description": "monthly if futures expired that day, weekly if only options did"
+     },
+     {
+      "name": "futures",
+      "type": "string",
+      "description": "yes if futures contracts expired that day"
+     },
+     {
+      "name": "options",
+      "type": "string",
+      "description": "yes if options contracts expired that day"
+     },
+     {
+      "name": "stock_underlyings",
+      "type": "integer",
+      "description": "for STOCKS: how many stocks had contracts expiring (empty for indices)",
+      "unit": "stocks"
+     },
+     {
+      "name": "last_trading_date",
+      "type": "date",
+      "description": "last session for those contracts"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "how the date was confirmed"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "special cases"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {expiry_date}:{underlying}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-fno-expiry"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "expiry_upcoming",
+   "path": "data/expiry_upcoming.csv",
+   "title": "Upcoming expiries",
+   "description": "Expiries after the latest session, listed by NSE or computed from the rule (marked).",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 40450,
+   "hash": "sha256:91e33dc9a839c011be911c9d6bdf9d84b58d8887d7fc67ea7e055567bd82c1d8",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "expiry_date",
+      "type": "date",
+      "description": "expiry date"
+     },
+     {
+      "name": "weekday",
+      "type": "string",
+      "description": "day name"
+     },
+     {
+      "name": "underlying",
+      "type": "string",
+      "description": "index symbol or STOCKS"
+     },
+     {
+      "name": "segment",
+      "type": "string",
+      "description": "index or stock"
+     },
+     {
+      "name": "expiry_type",
+      "type": "string",
+      "description": "weekly or monthly"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "listed (NSE lists contracts with this expiry) or computed (from the rule; may move)"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "which session's contract list, or which rule"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {expiry_date}:{underlying}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-fno-expiry"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "nse_fno_expiry",
+   "path": "nse_fno_expiry.ics",
+   "title": "Calendar file (ICS)",
+   "description": "NIFTY weekly and monthly expiry days from September 2025; computed dates say so in the title.",
+   "format": "ics",
+   "mediatype": "text/calendar",
+   "encoding": "utf-8",
+   "bytes": 42441,
+   "hash": "sha256:334b61b6cdc1a341780dd2ff8c6c427ce1f52258657f9fdcb82926eb685a2d0b",
+   "profile": "data-resource"
+  }
+ ]
+}

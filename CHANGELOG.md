@@ -1,0 +1,11 @@
+# Changelog — NSE F&O expiry calendar
+
+Semantic versioning: PATCH = new or corrected rows (same columns); MINOR = columns or files added; MAJOR = a change that can break a reader. Each MINOR / MAJOR version is a GitHub Release with a DOI on Zenodo.
+
+## 1.1.0 — 2026-12-19
+
+Every CSV gains row_id and source at the end. datapackage.json, SHA256SUMS and CHANGELOG.md added. Past expiries are added each evening from the day's F&O contract list; upcoming dates are refreshed.
+
+## 1.0.0 — 2026-12-08
+
+First release: expiries 15 Jan 2016 to 1 Dec 2026 and upcoming expiries to 28 Dec 2027, ICS calendar.
