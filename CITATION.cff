@@ -6,8 +6,12 @@ authors:
   - family-names: "Lalwani"
     given-names: "Abhishek"
     affiliation: "tietiy.in"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-19"
+doi: "10.5281/zenodo.25441130"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25441130"
 license: CC-BY-4.0
 repository-code: "https://github.com/tietiy/nse-fno-expiry-calendar"
 url: "https://tietiy.in/data/open/tietiy-nse-fno-expiry/"

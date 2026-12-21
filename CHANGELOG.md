@@ -2,6 +2,10 @@
 
 Semantic versioning: PATCH = new or corrected rows (same columns); MINOR = columns or files added; MAJOR = a change that can break a reader. Each MINOR / MAJOR version is a GitHub Release with a DOI on Zenodo.
 
+## 1.1.1 — 2026-12-21
+
+Data till 2026-12-21. Rows corrected or refreshed.
+
 ## 1.1.0 — 2026-12-19
 
 Every CSV gains row_id and source at the end. datapackage.json, SHA256SUMS and CHANGELOG.md added. Past expiries are added each evening from the day's F&O contract list; upcoming dates are refreshed.
