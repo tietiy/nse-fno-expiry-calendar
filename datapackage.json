@@ -4,7 +4,7 @@
  "id": "https://doi.org/10.5281/zenodo.25441130",
  "title": "NSE F&O expiry calendar",
  "description": "Every NSE futures and options expiry date since January 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty, Nifty Next 50, other index contracts and stock F&O), one row per underlying per expiry, plus the upcoming expiries: dates NSE has already listed and dates computed from NSE's current rule, clearly marked. CSV and a subscribable ICS calendar.",
- "version": "1.1.1",
+ "version": "1.1.2",
  "homepage": "https://tietiy.in/data/open/tietiy-nse-fno-expiry/",
  "keywords": [
   "NSE",
@@ -18,8 +18,8 @@
   "open data"
  ],
  "created": "2026-12-08",
- "modified": "2026-12-21",
- "temporalCoverage": "2016-01-01/2026-12-21",
+ "modified": "2026-12-22",
+ "temporalCoverage": "2016-01-01/2026-12-22",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -64,8 +64,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 373575,
-   "hash": "sha256:48ab509d544f940357790199f67d6c76a78accc65335c71e73345115e60327d9",
+   "bytes": 373768,
+   "hash": "sha256:9f1941a8513d9c31318ce5a3f28b64c5be5a252b37bd7b55b271ca9e3d9356ef",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -164,8 +164,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 40450,
-   "hash": "sha256:246e5330a6f214491bcc17b9afd756336fa949701df51fe834ef0c0f13afc109",
+   "bytes": 40267,
+   "hash": "sha256:6996012f77f8d9db6d2232d78c85ead5d12eb1661abc331177825ad992c945fc",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -244,7 +244,7 @@
    "mediatype": "text/calendar",
    "encoding": "utf-8",
    "bytes": 42441,
-   "hash": "sha256:b83f3c3c4b938d38c9f5eb19b9c02b016b57a8e1408427cf9accd74d24b6bd9c",
+   "hash": "sha256:f3a2038d598188e241bdef4f6cb0e45c595acdd864f4833597ac5bed730ff3ad",
    "profile": "data-resource"
   }
  ],

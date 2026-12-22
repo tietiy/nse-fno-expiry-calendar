@@ -1865,3 +1865,4 @@ expiry_date,weekday,underlying,segment,expiry_type,futures,options,stock_underly
 2026-12-01,Tuesday,NIFTY,index,weekly,no,yes,,2026-12-01,contracts with this expiry traded in the NSE F&O bhavcopy of the expiry day,,2026-12-01:NIFTY,tietiy.in/data/open/tietiy-nse-fno-expiry
 2026-12-08,Tuesday,NIFTY,index,weekly,no,yes,,2026-12-08,contracts with this expiry traded in the NSE F&O bhavcopy of the expiry day,,2026-12-08:NIFTY,tietiy.in/data/open/tietiy-nse-fno-expiry
 2026-12-15,Tuesday,NIFTY,index,weekly,no,yes,,2026-12-15,contracts with this expiry traded in the NSE F&O bhavcopy of the expiry day,,2026-12-15:NIFTY,tietiy.in/data/open/tietiy-nse-fno-expiry
+2026-12-22,Tuesday,NIFTY,index,weekly,no,yes,,2026-12-22,contracts with this expiry traded in the NSE F&O bhavcopy of the expiry day,,2026-12-22:NIFTY,tietiy.in/data/open/tietiy-nse-fno-expiry
